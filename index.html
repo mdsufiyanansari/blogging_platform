@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auth - Blog App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-box">
+
+        <!-- LOGIN -->
+        <div id="loginForm">
+            <h2>Welcome Back</h2>
+
+            <input type="email" id="loginEmail" placeholder="Email">
+
+            <div class="password-box">
+                <input type="password" id="loginPassword" placeholder="Password">
+                <span onclick="togglePassword('loginPassword')">👁️</span>
+            </div>
+
+            <button onclick="login()">Login</button>
+            <p class="reg_account">Don't have account? <span onclick="showRegister()">Register</span></p>
+        </div>
+
+        <!-- REGISTER -->
+        <div id="registerForm" style="display:none;">
+            <h2>Create Account</h2>
+
+            <input type="text" id="regName" placeholder="Full Name">
+            <input type="email" id="regEmail" placeholder="Email">
+
+            <div class="password-box">
+                <input type="password" id="regPassword" placeholder="Password">
+                <span onclick="togglePassword('regPassword')">👁️</span>
+            </div>
+
+            <button onclick="register()">Register</button>
+            <p class="login_account">Already have account? <span onclick="showLogin()">Login</span></p>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

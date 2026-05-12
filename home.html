@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h2>MyBlog</h2>
+    <div class="nav-right">
+        <span id="userName"></span>
+        <button class="logout-btn" onclick="logout()">🚪 Logout</button>
+    </div>
+</header>
+
+<div class="dashboard">
+
+    <div class="post-box">
+        <h3>Create Post</h3>
+        <input type="text" id="title" placeholder="Blog Title">
+        <textarea id="content" placeholder="Write your blog..."></textarea>
+        <button onclick="addPost()">Publish</button>
+    </div>
+
+    
+    <div id="posts"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
